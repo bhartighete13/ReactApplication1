@@ -1,0 +1,24 @@
+.myclass
+{
+  /* background-color: antiquewhite;
+   
+  */
+  margin-right: 10px;
+}
+.booklist{
+  margin:20px;
+  display: flex;
+  gap:2rem;
+
+}
+
+.book{
+  background-color:aquamarine;
+  border-radius: 15px;
+  padding:20px;
+}
+.nav-link{
+  margin: 15px;
+  text-decoration: none;
+  font-size: 18px;
+}
